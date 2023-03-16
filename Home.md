@@ -1,0 +1,1 @@
+[Recycler]([url=https://postimages.org/][img]https://i.postimg.cc/wMYjMrTj/Verde-Marino-Triangular-Diagrama-de-Cola-de-Pescado-Diagrama.png[/img][/url])Welcome to the Punto_de_recolecci-n_de_reciclaje wiki!
